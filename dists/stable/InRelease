@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: arm64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 18:40:13 +0000
+Label: Beach Brawl
+Origin: Beach Brawl
+Suite: stable
+MD5Sum:
+ 9a23e43406580ee0967c4ddce652214e              146 Release
+ 3182a6a5d78179ff3a701569ec0d1ec7             1577 main/binary-arm64/Packages
+ edc8515a921a82bda8acdd307eef83a9              888 main/binary-arm64/Packages.gz
+SHA1:
+ 02df95d386d308d2b6fcac5f6f8026c30f6c7b72              146 Release
+ 4b5e08a9877865555a841aa935b2216ea8bd7531             1577 main/binary-arm64/Packages
+ d788e71a615acb8bd91ebf614222bf5a7fcb724f              888 main/binary-arm64/Packages.gz
+SHA256:
+ 244204345b5269809170e46f4b05a1578392ad06fe7fbd0f2e78a87a038731f1              146 Release
+ 37405b06a4e0127e79e534686295ca8c9c1a350d2edc10c5d43f9413680e9f40             1577 main/binary-arm64/Packages
+ 52a1de2f74ac7df814f598af06b4c366e9954c361a776deea8610d91f4e738d5              888 main/binary-arm64/Packages.gz
+SHA512:
+ e1ad5b0b1470e5f0b1f90b663e73817815e36b0842a7b192d8bdc12a27ced435c358cd9724c27f971244b032adaaa6d0bbe93dbfc13366c7133551251ba8017f              146 Release
+ acdf563a66d49f12363351a9af84bd49967dc9538f557af12f50c23f0f46a42c43fc103d3c00bba304ea076eceb5eda4ce9d516281d3180177b9d37c5ada926a             1577 main/binary-arm64/Packages
+ 11746d5ebb2ccbeb987fc2ed637f889892275dac9004fb8697f3fa99545e82d4ef42655930ce4f92cf802394893c5899e6cfb2808b9cb3edffc0d58f83521d9f              888 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTmroIwcvNNyZCYnQF0snP5tJJK/QUCaxxDjQAKCRB0snP5tJJK
+/VXlAPwKwPW/pv6fkzGi2XOxa/BV2vyfQmL7EYDLwMe8KUi8+gD7B7KL7afUnK+D
+FqniRc7zH8Cr+NuiqA+LL69x+JepHgw=
+=cNze
+-----END PGP SIGNATURE-----
