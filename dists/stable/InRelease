@@ -4,30 +4,30 @@ Hash: SHA512
 Architectures: arm64
 Codename: stable
 Components: main
-Date: Fri, 11 Dec 2026 20:32:05 +0000
+Date: Fri, 11 Dec 2026 20:35:44 +0000
 Label: Beach Brawl
 Origin: Beach Brawl
 Suite: stable
 MD5Sum:
- af06f320a62308e8a3946f88d8622dc1              146 Release
- 28a13c76d7104e8d223ee30e4df568f2             1577 main/binary-arm64/Packages
- 6ca5cec9c654846f1add4c229342b4cb              891 main/binary-arm64/Packages.gz
+ aa9174f6963fd49f95f4560338caf8a1              146 Release
+ 16b5ab3c985e84d04dd7711fa452b21d             1577 main/binary-arm64/Packages
+ 3c2bba614241010c762e407ffe1f531f              892 main/binary-arm64/Packages.gz
 SHA1:
- 2d275a4c45747aacb78b60af69cdfacd1de54c61              146 Release
- 11a59acfb86e33dd6307a399f58f8cda69c05a6a             1577 main/binary-arm64/Packages
- fef3272b17009c062ab4d1d902b222f2b0f18ce7              891 main/binary-arm64/Packages.gz
+ 5a524a81dd4a095d5302be0dbcfb04e0659e141b              146 Release
+ cb7ecb0fdcc7939e290825b63b0ea9afe13e1d74             1577 main/binary-arm64/Packages
+ f39f1a7402ea2535dcce6c2c7aae8135c0176fc8              892 main/binary-arm64/Packages.gz
 SHA256:
- 02f30a1a76bfeec8256cd151bca5708fab01c59848a9e81e0dc04b00fd19a44b              146 Release
- 4beb4e07d74baa7c49c5c74f98d81078719ddd1c827b30e370f15e72e0aaa6f6             1577 main/binary-arm64/Packages
- 25c8016e5794f52406cdcc8e405cd2845dcad22eac9a78a8666baec58bb4bb7b              891 main/binary-arm64/Packages.gz
+ 6c8d491d40c94d1e319445034fdef88e533e7f5bec1d49d0451a5442d683b841              146 Release
+ fa1debb99c5d46005d683fb7af7b839c83ce99fefabe665f86af71380cd582bc             1577 main/binary-arm64/Packages
+ 7e0b827d35c27adbfb47249e02c286a6d82e9abf3a03f1e27d6f2adb73777c27              892 main/binary-arm64/Packages.gz
 SHA512:
- 38fa0c0e3c2cc5513c4eeb531bfe84b0816e6123825879cae11369a769ca9d0a01830cc4b829d47f7f0cc1ee7a1bad6810ac7b36758e3f3debc31bdf19289359              146 Release
- b443530cd5ffdfbfe94e1bd927ae1a8aa77f9c0fe0da72bc6b3c65793b7b8e5bd4c9bfe609dfbfd1f564f3eb9a7e5d2fa36d9e4603753b3b0cab58f8094eb9d3             1577 main/binary-arm64/Packages
- 29e668df55330b3793d432da46919067a2c671c4598284fea48d7da363102d3cffb7087e6985b3dc9df18076d2744db9ca6bd56a15425d0a4acfbb49ff420c07              891 main/binary-arm64/Packages.gz
+ 079b6a31d25a64ec1cde9555c50689e5025bf849416d65e57b2ac43e3fff2e5a24925feaca75e041c9d73c9a68774b50a41a3bf6b3e6ace7481e6ad991c052e1              146 Release
+ c1fad7e9c98840657fff30ae16aeb6b39f6f8eff4666dcf9cd66aff8e0ef85b03353b63e5a9c17f4143ca704160a2ddca2ed1874ff7a119d437fc2887837f6d6             1577 main/binary-arm64/Packages
+ f67fc4401bd25ef97130d2c60f751f616658c36dd9eb2ed9abd1ca8a6d5bbea7fb5fb536809caf470675794326351545598f609847033fcb447548dda0edaac1              892 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTmroIwcvNNyZCYnQF0snP5tJJK/QUCaxxdxQAKCRB0snP5tJJK
-/QZ1AQCQk9Mm1H1WceWK+X+hsjMvyFo/SNlYY6odeNxF+ZuhkQD/bJO7XoFJWb1N
-b/iWWoNRXf9Fm7WQ4/UeTCxXg4HQuQg=
-=p/Zi
+iHUEARYKAB0WIQTmroIwcvNNyZCYnQF0snP5tJJK/QUCaxxeoAAKCRB0snP5tJJK
+/T8yAP98xBMAB5m6KblYZMlf5gB0H4aIZarHDJb96MHN72Ff+AEA0sG5ya2iqH/O
+1SVsGsXb/fojCTfwlp4UZNEJ6sdkEAE=
+=HWHb
 -----END PGP SIGNATURE-----
