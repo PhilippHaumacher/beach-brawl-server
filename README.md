@@ -40,7 +40,12 @@ Der Server meldet seine aktuelle Adresse selbst. Im Spiel steht in der Lobby dan
 | Neu starten | `sudo systemctl restart beach-brawl-server` |
 | Sofort aktualisieren | `sudo apt-get update && sudo apt-get install beach-brawl-server` |
 | Einstellungen | `sudo nano /etc/beach-brawl/server.cfg` |
-| Entfernen | `sudo apt-get purge beach-brawl-server beach-brawl-engine` |
+| Konten der Spieler anzeigen | `sudo beach-brawl-konto` |
+| Spieler hat sein Passwort vergessen | `sudo beach-brawl-konto passwort NAME`, dann im Spiel „Neues Konto“ mit demselben Namen |
+| Entfernen (löscht auch die Konten) | `sudo apt-get purge beach-brawl-server beach-brawl-engine` |
+
+Die Konten (Name, Prüfwert des Passworts, Fortschritt) liegen in `/var/lib/beach-brawl-server`.
+Bei einer neuen Version bleiben sie erhalten.
 
 ## Inhalt
 
