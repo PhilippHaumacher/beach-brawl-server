@@ -1,23 +1,23 @@
 Architectures: arm64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 13:05:15 +0000
+Date: Sat, 26 Dec 2026 13:46:52 +0000
 Label: Beach Brawl
 Origin: Beach Brawl
 Suite: stable
 MD5Sum:
- e4b9ae246754d0efc571ba0ea02b7d5c              146 Release
- e3a76d41cb9df389936cf3e1fa7170a6             1581 main/binary-arm64/Packages
- 678adbe71841c4236b307f84b8e89357              895 main/binary-arm64/Packages.gz
+ 265ddcc518c9f5876de7b6a5621f0d70              146 Release
+ d4396e1cf4dd9939d5881ec3ec5ed48e             1581 main/binary-arm64/Packages
+ b18408eb4a237dd57659cde6fed20df8              893 main/binary-arm64/Packages.gz
 SHA1:
- 820ecb32847234872ed2591e0a233c919dc80a45              146 Release
- a0a47f0ae46cb1d8cd277e261f1c5d75a4db676d             1581 main/binary-arm64/Packages
- 65c54d4d5cff24c1c338a13c51ae4147755c1a77              895 main/binary-arm64/Packages.gz
+ cbf9e8492aa8f5c45abf89b24294164f602500e2              146 Release
+ fb29003fd7be171305eb71541f7a6b1282644052             1581 main/binary-arm64/Packages
+ 7f3e9d108c17f993bc47f857ae9fb81944699e34              893 main/binary-arm64/Packages.gz
 SHA256:
- fd6b2f7d8373cc36aabf82b8ea2b7506278f3d1219d311b0c7cf4a97bb1467b3              146 Release
- f15ae6cdd55b5d2402203cdadcb2b56733ec127b246009ebf66f33717ef670c8             1581 main/binary-arm64/Packages
- e295e4134b1b53195b9872fed2e51c6cd104b050fecbd78b2a147d0b26445720              895 main/binary-arm64/Packages.gz
+ bc7ac7a8909de72c6c5f7f34a6b94909e1233569cf2e786c1e1d80244a6ed24a              146 Release
+ e5e3e2686fbb24e6c2b6b42236007e1eff4aee88cceb479cdc8430e6748854ed             1581 main/binary-arm64/Packages
+ 22805be77013a6851deead685daa8b06ac1631efb6d41202bd8b2d54f2179ddd              893 main/binary-arm64/Packages.gz
 SHA512:
- 8e679569cf378ead544d55cb9f70865ec66993fca5ef09801ac7d13f17058b58cc3109e36c5d5900fa22b5b4f81dc3f68d5435390d0203a6aceeab247144603b              146 Release
- 95c998c0c887daed02fed85293d72587461c208d13b689e6d49bc80119b0457d0d35fad5a61cbd6f5ec4ac05f3a5b34f243f065acb0c1e5e62812ea484a097dc             1581 main/binary-arm64/Packages
- f441a7a84d9831dea797bbf8353a3aeadd6528ed8836274a151e6549921d906941f19e22f9866852b2cd687e58b2f4dfeda8e74447a5ea9ab1a21ada5116ffee              895 main/binary-arm64/Packages.gz
+ 1a17430d884a13a7ee2871699337bb125812f50aab8d444eb9eb32ed913932e5a0fcfdd341524152b43a46793bf7779ca4708ce7f4e3c4340562b375def87ccd              146 Release
+ 4a9f0f7b57d20657bfc6028bb797168aa3e84400a606761f14f322df57570bd90ae91eb5e3c9850d9fd42908373c0e169e9ce48f6a83d654b61c97bff439079d             1581 main/binary-arm64/Packages
+ 382199d178d2a6edd04696e7dd237b9fd54ab397a5e81a5eec380abb8adc781f9cbc25bbe19ffa1d346b93a683beabd7654489e1334b30019dbcd2fb49c57027              893 main/binary-arm64/Packages.gz
