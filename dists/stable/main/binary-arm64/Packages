@@ -16,19 +16,19 @@ Description: Godot-Laufzeit 4.7.2 für den Beach-Brawl-Server
 
 Package: beach-brawl-server
 Architecture: arm64
-Version: 237
+Version: 238
 Priority: optional
 Section: games
 Maintainer: Beach Brawl <beach-brawl-apt@users.noreply.github.com>
-Installed-Size: 23080
+Installed-Size: 23084
 Depends: beach-brawl-engine (= 4.7.2), passwd
-Filename: pool/main/beach-brawl-server_237_arm64.deb
-Size: 17394596
-MD5sum: b98dca4c3b621e3628047831f800777b
-SHA1: de789e0ce8ac66345f38549f09bf6c8b867d774e
-SHA256: 4244aac3df497b7076a3c9c2bbff29ea2fd171e2cf3ea6fff15bd2b6c30292f2
-SHA512: 7c2cc4d7d2992ede7cd145adc61187dc3e84f308fad9b4ed4daee29e114fdd28a27a7cc66690b3bb31173ae2b9e506bb3b3317cd3d02957ca951cfbf7e426beb
-Description: Beach Brawl Spielserver (Version 237)
+Filename: pool/main/beach-brawl-server_238_arm64.deb
+Size: 17399052
+MD5sum: 9bd4024e6620db6ab1654600b56f15e2
+SHA1: b9c48089338971623e1ad86e181f2aff14d61383
+SHA256: e7f306b716403bd06ff62c6c3add23d2f0fefbaec50c212087f44aea72e38e28
+SHA512: 3926837db826f5fc0e3a45cd448734e3e569ebb40e900e37689d471b4349bba08f4365c29a5b1a2d27d63ddabed0ea4c491eeba005281dacd9b2e7ac03ce3c09
+Description: Beach Brawl Spielserver (Version 238)
  Fester Server für Beach Brawl ohne eigenen Spieler. Läuft im Hintergrund als
  systemd-Dienst beach-brawl-server, UDP-Port 7777, aktualisiert sich selbst per apt,
  wenn gerade niemand spielt. Einstellungen: /etc/beach-brawl/server.cfg
